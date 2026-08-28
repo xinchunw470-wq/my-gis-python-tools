@@ -11,6 +11,7 @@
 3. 记录 ArcGIS Pro、GeoPandas、GDAL 等工具的使用经验；
 4. 保存可复用的 Python 小工具；
 5. 逐步建立个人代码版本管理习惯。
+6. 已创建 `learn-branch` 学习分支。
 
 ## 当前目录
 
